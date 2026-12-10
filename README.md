@@ -47,3 +47,7 @@ LLALALLALALAA :
 
 THIS SHIT WORKS
 time to test.
+
+THROWS THIS BITCG IN HERE
+
+<img width="2048" height="381" alt="Untitled19_20261210135241" src="https://github.com/user-attachments/assets/20eb422b-83fc-4dea-a51c-a57e7e1dbe0e" />
