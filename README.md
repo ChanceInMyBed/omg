@@ -19,13 +19,12 @@ LLALALLALALAA :
 
   ᧔ෆ᧓
 
-𓆩 𝖔𝖕𝖊𝖓 𝖙𝖔 𝖒𝖆𝖐𝖊 𝖋𝖗𝖎𝖊𝖓𝖉𝖘 = 𝖆𝖘𝖐 / 𝖜𝖍𝖎𝖘𝖕𝖊𝖗 𝖙𝖔 𝖆𝖉𝖉 𓆪 !
+𓆩 𝖔𝖕𝖊𝖓 𝖙𝖔 𝖒𝖆𝖐𝖊 𝖋𝖗𝖎𝖊𝖓𝖉𝖘 = 𝖆𝖘𝖐 / 𝖜𝖍𝖎𝖘𝖕𝖊𝖗 𝖙𝖔 𝖆𝖉𝖉 𓆪
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
   
-. </p> </td>
+   </p> </td>
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p> <a href="https://git.io/typing-svg"><img/></a>
-
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
 
  ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif) . . . 𝕷𝖆𝖑𝖆𝖑𝖆𝖑𝖆𝖆𝖆𝖆 . . .
@@ -36,10 +35,9 @@ LLALALLALALAA :
 
  waiting . . .
  
-.
-
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
  /></a>
+ 
  </p> </td> </tr> </table></div>
 
 THIS SHIT WORKS
