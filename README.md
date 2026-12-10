@@ -24,7 +24,22 @@ LLALALLALALAA :
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
   
 . </p> </td>
-<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=B2F7F2D1&width=435&lines=You+and+me+baby+!;We+aint+nothing+but+mammals+!;So+lets+do+it+like+they+do+it+on+%2C;Discovery+channel+%3A%29+!" alt="Typing SVG" /></a>
+<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> <a href="https://git.io/typing-svg"><img/></a>
+
+꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
+
+ ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif) . . . 𝕷𝖆𝖑𝖆𝖑𝖆𝖑𝖆𝖆𝖆𝖆 . . .
+
+𝖋𝖚𝖙𝖚𝖗𝖊 𝖕𝖑𝖆𝖓𝖘 𝖋𝖔𝖗 𝖙𝖍𝖆 𝖘𝖕𝖆𝖈𝖊 𝖍𝖊𝖗𝖊 :)
+
+<img width="260" height="280" alt="image" src="https://github.com/user-attachments/assets/05255f86-f6bd-4abe-a090-d1f2f0ca686c" />
+
+ waiting . . .
+ 
+.
+
+꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
+ /></a>
  </p> </td> </tr> </table></div>
 
 THIS SHIT WORKS
