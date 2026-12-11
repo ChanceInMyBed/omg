@@ -70,22 +70,21 @@ $${\color{#38bdf8}\textsf{Your light blue text here}}$$
 
 oooh NEVERMIND IT WORKS IT WORKS !!
 
-$${\color{#7dd3fc}\textbf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$
+$${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
 
 
 
 <details><summary> $${\color{#7dd3fc}\textbf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$: </summary>
 
-꒰ྀི১  [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012](https://github.com/pt-fandom) ෆ᧓
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$  [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012](https://github.com/pt-fandom) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
-꒰ྀི১ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pt-of-forsaken) ෆ᧓
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pt-of-forsaken) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
-꒰ྀི১ [𝕻𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/pt-everypony) ෆ᧓
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝕻𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/pt-everypony) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
-꒰ྀི১ [𝕮𝖔𝖒𝖒𝖔𝖓 𝖉𝖔𝖈𝖐𝖘 𝖉𝖜𝖊𝖑𝖑𝖊𝖗 !](https://github.com/pt-everypony) ෆ᧓
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝕮𝖔𝖒𝖒𝖔𝖓 𝖉𝖔𝖈𝖐𝖘 𝖉𝖜𝖊𝖑𝖑𝖊𝖗 !](https://github.com/pt-everypony) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
-꒰ྀི১ [𝕹𝖆𝖚𝖌𝖍𝖙𝖞 𝖑𝖎𝖘𝖙 !](https://github.com/PT-OF-CHRISTMAS) ෆ᧓
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝕹𝖆𝖚𝖌𝖍𝖙𝖞 𝖑𝖎𝖘𝖙 !](https://github.com/PT-OF-CHRISTMAS) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
-᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓
-
+$${\color{#7dd3fc}\textbf{᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓}}$$
