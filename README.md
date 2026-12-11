@@ -87,4 +87,4 @@ $${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝕮𝖔𝖒𝖒𝖔𝖓 𝖉𝖔�
 
 $${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝕹𝖆𝖚𝖌𝖍𝖙𝖞 𝖑𝖎𝖘𝖙 !](https://github.com/PT-OF-CHRISTMAS) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
 
-$${\color{#7dd3fc}\textbf{᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓}}$$
+$${\color{#e8d296}\textsf{᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓}}$$
