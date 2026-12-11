@@ -52,6 +52,6 @@ THROWS THIS BITCG IN HERE
 
 
 <details><summary> 𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! : </summary>
-𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 ! ( 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012 ) : @pt-fandom
+𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 ! ( 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012 ) : ![@pt-fandom](https://github.com/pt-fandom)
 
 
