@@ -70,12 +70,12 @@ $${\color{#38bdf8}\textsf{Your light blue text here}}$$
 
 oooh NEVERMIND IT WORKS IT WORKS !!
 
-$${\color{#7dd3fc}\textsf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$
+$${\color{#7dd3fc}\textbf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$
 
 
 
 
-<details><summary> 𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! : </summary>
+<details><summary> $${\color{#7dd3fc}\textbf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$: </summary>
 
 ꒰ྀི১  [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012](https://github.com/pt-fandom) ෆ᧓
 
