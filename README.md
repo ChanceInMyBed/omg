@@ -50,4 +50,8 @@ time to test.
 
 THROWS THIS BITCG IN HERE
 
-<img width="2048" height="381" alt="Untitled19_20261210135241" src="https://github.com/user-attachments/assets/20eb422b-83fc-4dea-a51c-a57e7e1dbe0e" />
+
+<details><summary> 𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! : </summary>
+𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 ! ( 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012 ) : @pt-fandom
+
+
