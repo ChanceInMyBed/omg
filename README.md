@@ -52,6 +52,14 @@ THROWS THIS BITCG IN HERE
 
 
 <details><summary> 𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! : </summary>
-𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 ! ( 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012 ) : ![@pt-fandom](https://github.com/pt-fandom)
 
+꒰ྀི১  [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012](https://github.com/pt-fandom) ෆ᧓
+
+꒰ྀི১ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pt-of-forsaken) ෆ᧓
+
+꒰ྀི১ [𝕻𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/pt-everypony) ෆ᧓
+
+꒰ྀི১ [𝕮𝖔𝖒𝖒𝖔𝖓 𝖉𝖔𝖈𝖐𝖘 𝖉𝖜𝖊𝖑𝖑𝖊𝖗 !](https://github.com/pt-everypony) ෆ᧓
+
+꒰ྀི১ [𝕹𝖆𝖚𝖌𝖍𝖙𝖞 𝖑𝖎𝖘𝖙 !](https://github.com/PT-OF-CHRISTMAS) ෆ᧓
 
