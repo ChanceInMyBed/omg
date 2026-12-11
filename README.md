@@ -68,6 +68,11 @@ yeah so wheres my text bitch
 
 $${\color{#38bdf8}\textsf{Your light blue text here}}$$
 
+oooh NEVERMIND IT WORKS IT WORKS !!
+
+$${\color{#7dd3fc}\textsf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$
+
+
 
 
 <details><summary> 𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! : </summary>
