@@ -50,6 +50,25 @@ time to test.
 
 THROWS THIS BITCG IN HERE
 
+wtff thos colors confuse me
+
+<code style="color : gold">TESTE</code>
+
+<$${\color{red}Welcome \space \color{lightblue}To \space \color{lightgreen}Github}$$ :
+
+WHAT?
+
+<span style"color : lightblue">
+
+$\color{#38bdf8}{\text{Your light blue text here}}$
+
+$\color{#38bdf8}{\textbf{Your bold light blue text}}$
+
+yeah so wheres my text bitch
+
+$${\color{#38bdf8}\textsf{Your light blue text here}}$$
+
+
 
 <details><summary> 𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! : </summary>
 
