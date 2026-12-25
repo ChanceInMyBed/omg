@@ -21,6 +21,15 @@
 
 <img width="1313" height="866" alt="Untitled48_Restored_20261225222323" src="https://github.com/user-attachments/assets/041b2199-f286-4d4d-8e12-ac735df740de" />
 
-<img width="1151" height="1748" alt="Untitled48_Restored_20261225222705" src="https://github.com/user-attachments/assets/553d3cea-9c5c-4fe9-a0c1-32af50bee23c" />
-
 <img width="1472" height="695" alt="Untitled48_Restored_20261225223824" src="https://github.com/user-attachments/assets/40adcfa1-f01e-46a2-9b3a-45a157d236ea" />
+
+
+<div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
+
+
+<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> hmmhm </p> </td>
+
+
+<td align="left" width="60%" valign="middle" style="padding: 20px;"><p>
+  <img width="1151" height="1748" alt="Untitled48_Restored_20261225222705" src="https://github.com/user-attachments/assets/553d3cea-9c5c-4fe9-a0c1-32af50bee23c" />
+</p> </td> </tr> </table></div>
