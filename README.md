@@ -34,4 +34,4 @@
   <img width="1151" height="1748" alt="Untitled48_Restored_20261225222705" src="https://github.com/user-attachments/assets/553d3cea-9c5c-4fe9-a0c1-32af50bee23c" />
 </p> </td> </tr> </table></div>
 
- $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎˊ˗_︶⋆︶ }}$$  ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=⋆+ʜᴇᴀᴅꜱʜᴏᴛꜱ​+˳.&color=8838c8) $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎˊ˗_︶⋆︶ }}$$
+ $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎˊ ˗ — ︶⋆︶ }}$$  ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=⋆+ʜᴇᴀᴅꜱʜᴏᴛꜱ​+˳.&color=8838c8) $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎˊ ˗ — ︶⋆︶ }}$$
